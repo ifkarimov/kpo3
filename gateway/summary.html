@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang='ru'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>$assignment | ВышBuild</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; color: #182720; background: #f6f7f3; font: 16px/1.5 'Inter', system-ui, sans-serif; }
+header { background: #183e35; color: white; padding: 14px max(5vw, calc((100vw - 1120px) / 2)); font-size: 20px; font-weight: 700; }
+main { max-width: 1120px; width: 90%; margin: 3rem auto; }
+h1 { margin: 0 0 1.5rem; font-size: clamp(1.8rem, 4vw, 2.6rem); overflow-wrap: anywhere; }
+dl { display: flex; flex-wrap: wrap; gap: 2rem; margin: 0 0 2rem; }
+dt, th { color: #475b50; font-size: .9rem; }
+dd { margin: 0; font-size: 1.6rem; font-weight: 650; }
+section { overflow-x: auto; background: white; border: 1px solid #ced9cf; border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; }
+td, th { padding: .85rem 1rem; border-bottom: 1px solid #e0e6df; text-align: left; }
+td { overflow-wrap: anywhere; }
+th { background: #edf1eb; }
+tr:last-child td { border-bottom: 0; }
+span { display: inline-block; border-radius: 4px; padding: .15rem .55rem; white-space: nowrap; }
+.passed { background: #daf0e0; color: #14512b; }
+.failed { background: #fbe4df; color: #872b1a; }
+.pending { background: #fff0c8; color: #725315; }
+a { color: #165b51; }
+</style>
+</head>
+<body>
+<header>ВышBuild</header>
+<main>
+<h1>Задание $assignment</h1>
+<dl>
+<div><dt>Всего сдач</dt><dd>$total</dd></div>
+<div><dt>Прошли</dt><dd>$passed</dd></div>
+<div><dt>Не прошли</dt><dd>$failed</dd></div>
+<div><dt>Ожидают проверки</dt><dd>$pending</dd></div>
+</dl>
+<section aria-label='Сдачи по заданию'>
+<table>
+<thead><tr><th>Студент</th><th>Файл</th><th>Время сдачи (UTC)</th><th>Проверка</th><th>Результат</th></tr></thead>
+<tbody>$rows</tbody>
+</table>
+</section>
+</main>
+</body>
+</html>
